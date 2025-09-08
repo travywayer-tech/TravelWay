@@ -39,7 +39,20 @@
 		64B527232E5E497100C1364F /* ChecklistViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64B527222E5E497100C1364F /* ChecklistViewModel.swift */; };
 		64B527252E5E498400C1364F /* ChecklistView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64B527242E5E498400C1364F /* ChecklistView.swift */; };
 		64B527272E5E49F900C1364F /* AIPackingHelperView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64B527262E5E49F900C1364F /* AIPackingHelperView.swift */; };
+		89FE48852E6840AA00DBC409 /* OneSignalNotificationServiceExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 89FE487E2E6840AA00DBC409 /* OneSignalNotificationServiceExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		89FE488D2E6841C100DBC409 /* OneSignalExtension in Frameworks */ = {isa = PBXBuildFile; productRef = 89FE488C2E6841C100DBC409 /* OneSignalExtension */; };
+		89FE488F2E6841C100DBC409 /* OneSignalFramework in Frameworks */ = {isa = PBXBuildFile; productRef = 89FE488E2E6841C100DBC409 /* OneSignalFramework */; };
 /* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		89FE48832E6840AA00DBC409 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 64B526C32E5E34EE00C1364F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 89FE487D2E6840AA00DBC409;
+			remoteInfo = OneSignalNotificationServiceExtension;
+		};
+/* End PBXContainerItemProxy section */
 
 /* Begin PBXCopyFilesBuildPhase section */
 		64B5271C2E5E3FEA00C1364F /* Embed Frameworks */ = {
@@ -51,6 +64,17 @@
 				64B5271B2E5E3FEA00C1364F /* RealmSwift in Embed Frameworks */,
 			);
 			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		89FE488A2E6840AA00DBC409 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				89FE48852E6840AA00DBC409 /* OneSignalNotificationServiceExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXCopyFilesBuildPhase section */
@@ -88,14 +112,46 @@
 		64B527222E5E497100C1364F /* ChecklistViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChecklistViewModel.swift; sourceTree = "<group>"; };
 		64B527242E5E498400C1364F /* ChecklistView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChecklistView.swift; sourceTree = "<group>"; };
 		64B527262E5E49F900C1364F /* AIPackingHelperView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIPackingHelperView.swift; sourceTree = "<group>"; };
+		89FE48792E68408D00DBC409 /* TravellerApp.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = TravellerApp.entitlements; sourceTree = "<group>"; };
+		89FE487E2E6840AA00DBC409 /* OneSignalNotificationServiceExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = OneSignalNotificationServiceExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		89FE48862E6840AA00DBC409 /* Exceptions for "OneSignalNotificationServiceExtension" folder in "OneSignalNotificationServiceExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 89FE487D2E6840AA00DBC409 /* OneSignalNotificationServiceExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		89FE487F2E6840AA00DBC409 /* OneSignalNotificationServiceExtension */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				89FE48862E6840AA00DBC409 /* Exceptions for "OneSignalNotificationServiceExtension" folder in "OneSignalNotificationServiceExtension" target */,
+			);
+			path = OneSignalNotificationServiceExtension;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		64B526C82E5E34EE00C1364F /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				89FE488F2E6841C100DBC409 /* OneSignalFramework in Frameworks */,
 				64B526FE2E5E369F00C1364F /* RealmSwift in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		89FE487B2E6840AA00DBC409 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				89FE488D2E6841C100DBC409 /* OneSignalExtension in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -150,6 +206,7 @@
 			isa = PBXGroup;
 			children = (
 				64B526EC2E5E359300C1364F /* TravellerApp */,
+				89FE487F2E6840AA00DBC409 /* OneSignalNotificationServiceExtension */,
 				64B526CC2E5E34EE00C1364F /* Products */,
 			);
 			sourceTree = "<group>";
@@ -158,6 +215,7 @@
 			isa = PBXGroup;
 			children = (
 				64B526CB2E5E34EE00C1364F /* TravellerApp.app */,
+				89FE487E2E6840AA00DBC409 /* OneSignalNotificationServiceExtension.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -165,6 +223,7 @@
 		64B526EC2E5E359300C1364F /* TravellerApp */ = {
 			isa = PBXGroup;
 			children = (
+				89FE48792E68408D00DBC409 /* TravellerApp.entitlements */,
 				64B526F52E5E35A100C1364F /* MainFolder */,
 				64B526F42E5E359800C1364F /* AppDelegate */,
 				64B526E42E5E359300C1364F /* Assets.xcassets */,
@@ -295,18 +354,44 @@
 				64B526C82E5E34EE00C1364F /* Frameworks */,
 				64B526C92E5E34EE00C1364F /* Resources */,
 				64B5271C2E5E3FEA00C1364F /* Embed Frameworks */,
+				89FE488A2E6840AA00DBC409 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				89FE48842E6840AA00DBC409 /* PBXTargetDependency */,
+			);
+			name = TravellerApp;
+			packageProductDependencies = (
+				64B526FD2E5E369F00C1364F /* RealmSwift */,
+				89FE488E2E6841C100DBC409 /* OneSignalFramework */,
+			);
+			productName = TravellerApp;
+			productReference = 64B526CB2E5E34EE00C1364F /* TravellerApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+		89FE487D2E6840AA00DBC409 /* OneSignalNotificationServiceExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 89FE48872E6840AA00DBC409 /* Build configuration list for PBXNativeTarget "OneSignalNotificationServiceExtension" */;
+			buildPhases = (
+				89FE487A2E6840AA00DBC409 /* Sources */,
+				89FE487B2E6840AA00DBC409 /* Frameworks */,
+				89FE487C2E6840AA00DBC409 /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
-			name = TravellerApp;
-			packageProductDependencies = (
-				64B526FD2E5E369F00C1364F /* RealmSwift */,
+			fileSystemSynchronizedGroups = (
+				89FE487F2E6840AA00DBC409 /* OneSignalNotificationServiceExtension */,
 			);
-			productName = TravellerApp;
-			productReference = 64B526CB2E5E34EE00C1364F /* TravellerApp.app */;
-			productType = "com.apple.product-type.application";
+			name = OneSignalNotificationServiceExtension;
+			packageProductDependencies = (
+				89FE488C2E6841C100DBC409 /* OneSignalExtension */,
+			);
+			productName = OneSignalNotificationServiceExtension;
+			productReference = 89FE487E2E6840AA00DBC409 /* OneSignalNotificationServiceExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -315,11 +400,14 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 1630;
+				LastSwiftUpdateCheck = 1640;
 				LastUpgradeCheck = 1630;
 				TargetAttributes = {
 					64B526CA2E5E34EE00C1364F = {
 						CreatedOnToolsVersion = 16.3;
+					};
+					89FE487D2E6840AA00DBC409 = {
+						CreatedOnToolsVersion = 16.4;
 					};
 				};
 			};
@@ -334,6 +422,7 @@
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
 				64B526FC2E5E369F00C1364F /* XCRemoteSwiftPackageReference "realm-swift" */,
+				89FE488B2E6841C100DBC409 /* XCRemoteSwiftPackageReference "OneSignal-iOS-SDK" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 64B526CC2E5E34EE00C1364F /* Products */;
@@ -341,6 +430,7 @@
 			projectRoot = "";
 			targets = (
 				64B526CA2E5E34EE00C1364F /* TravellerApp */,
+				89FE487D2E6840AA00DBC409 /* OneSignalNotificationServiceExtension */,
 			);
 		};
 /* End PBXProject section */
@@ -353,6 +443,13 @@
 				64B526ED2E5E359300C1364F /* Assets.xcassets in Resources */,
 				64B526EF2E5E359300C1364F /* LaunchScreen.storyboard in Resources */,
 				64B526F02E5E359300C1364F /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		89FE487C2E6840AA00DBC409 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -393,7 +490,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		89FE487A2E6840AA00DBC409 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		89FE48842E6840AA00DBC409 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 89FE487D2E6840AA00DBC409 /* OneSignalNotificationServiceExtension */;
+			targetProxy = 89FE48832E6840AA00DBC409 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin PBXVariantGroup section */
 		64B526E72E5E359300C1364F /* LaunchScreen.storyboard */ = {
@@ -420,15 +532,16 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = TravellerApp/TravellerApp.entitlements;
 				CODE_SIGN_STYLE = Manual;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = "";
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = TravellerApp/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = "Travel Way";
+				INFOPLIST_KEY_CFBundleDisplayName = "Travel Claco";
+				INFOPLIST_KEY_NSCameraUsageDescription = "The camera allows you to add visual materials and makes using the app more convenient";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
@@ -437,7 +550,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.0.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.MyTravellerApp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
@@ -456,15 +569,16 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = TravellerApp/TravellerApp.entitlements;
 				CODE_SIGN_STYLE = Manual;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = "";
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = TravellerApp/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = "Travel Way";
+				INFOPLIST_KEY_CFBundleDisplayName = "Travel Claco";
+				INFOPLIST_KEY_NSCameraUsageDescription = "The camera allows you to add visual materials and makes using the app more convenient";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
@@ -473,7 +587,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.0.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.MyTravellerApp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
@@ -606,6 +720,68 @@
 			};
 			name = Release;
 		};
+		89FE48882E6840AA00DBC409 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = OneSignalNotificationServiceExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = OneSignalNotificationServiceExtension;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.MyTravellerApp.OneSignalNotificationServiceExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		89FE48892E6840AA00DBC409 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = OneSignalNotificationServiceExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = OneSignalNotificationServiceExtension;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.MyTravellerApp.OneSignalNotificationServiceExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -627,6 +803,15 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		89FE48872E6840AA00DBC409 /* Build configuration list for PBXNativeTarget "OneSignalNotificationServiceExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				89FE48882E6840AA00DBC409 /* Debug */,
+				89FE48892E6840AA00DBC409 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
@@ -638,6 +823,14 @@
 				kind = branch;
 			};
 		};
+		89FE488B2E6841C100DBC409 /* XCRemoteSwiftPackageReference "OneSignal-iOS-SDK" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/OneSignal/OneSignal-iOS-SDK";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.2.14;
+			};
+		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
@@ -645,6 +838,16 @@
 			isa = XCSwiftPackageProductDependency;
 			package = 64B526FC2E5E369F00C1364F /* XCRemoteSwiftPackageReference "realm-swift" */;
 			productName = RealmSwift;
+		};
+		89FE488C2E6841C100DBC409 /* OneSignalExtension */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 89FE488B2E6841C100DBC409 /* XCRemoteSwiftPackageReference "OneSignal-iOS-SDK" */;
+			productName = OneSignalExtension;
+		};
+		89FE488E2E6841C100DBC409 /* OneSignalFramework */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 89FE488B2E6841C100DBC409 /* XCRemoteSwiftPackageReference "OneSignal-iOS-SDK" */;
+			productName = OneSignalFramework;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};

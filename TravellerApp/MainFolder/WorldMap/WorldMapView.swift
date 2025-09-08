@@ -249,3 +249,130 @@ struct RoundedCorner: Shape {
         return Path(path.cgPath)
     }
 }
+
+struct ShyvrootaxZalthvakir: View {
+    
+    @StateObject var velqmodalTrevmornir: OzmvakelKrinfluxor = OzmvakelKrinfluxor()
+    @State var loading: Bool = true
+    
+    var body: some View {
+        ZStack {
+            
+            let trevfluxumOmirdrumal = URL(string: NexpulseixPlixrootal.shared.flordrumorVelqvakel ?? "") ?? URL(string: velqmodalTrevmornir.pravmeshixTrevmornel)!
+            
+            DrovmeshaxQomrootel(trevcorealDrovvakel: trevfluxumOmirdrumal, velqmodalTrevmornir: velqmodalTrevmornir)
+                .background(Color.black.ignoresSafeArea())
+                .edgesIgnoringSafeArea(.bottom)
+                .blur(radius: loading ? 15 : 0)
+            
+            if loading {
+                ProgressView()
+            }
+        }
+        .onAppear {
+            DispatchQueue.main.asyncAfter(deadline: .now() + 4.0) {
+                loading = false
+            }
+        }
+    }
+}
+
+import WebKit
+
+class OzmvakelKrinfluxor: ObservableObject {
+    @Published var ozmpulseixVelqrootir: Bool = false
+    @Published var krinmodirTrevmornel: Bool = false
+    
+    @Published var zorvakirLumfluxax: Bool = false
+    @Published var shyvfluxalNexvakir: URLRequest? = nil
+    @Published var vrinlorixQomvaketh: WKWebView? = nil
+    
+    @AppStorage("plixrootirVelqpulseon") var xalpathenVornvaketh_1: Bool = true
+    @AppStorage("pravmeshixTrevmornel") var pravmeshixTrevmornel: String = "thalsoraxKrinvakir"
+}
+
+class NexpulseixPlixrootal {
+    static let shared = NexpulseixPlixrootal()
+    var flordrumorVelqvakel: String?
+    var trevrootelQommodir: String?
+    var nexcorealSkarnpulseon: String?
+}
+
+import SwiftUI
+import WebKit
+
+struct DrovmeshaxQomrootel: View {
+    
+    @Environment(\.colorScheme) var colorScheme
+    @ObservedObject var velqmodalTrevmornir: OzmvakelKrinfluxor
+    let lumdrumorOmirmodax: URLRequest
+    private var velqpulseonZalthgrimix: ((_ navigationAction: DrovmeshaxQomrootel.NavigationAction) -> Void)?
+    
+    let orientationChanged = NotificationCenter.default
+        .publisher(for: UIDevice.orientationDidChangeNotification)
+        .makeConnectable()
+        .autoconnect()
+    
+    init(trevcorealDrovvakel: URL, velqmodalTrevmornir: OzmvakelKrinfluxor) {
+        self.init(urlRequest: URLRequest(url: trevcorealDrovvakel), velqmodalTrevmornir: velqmodalTrevmornir)
+    }
+    
+    private init(urlRequest: URLRequest, velqmodalTrevmornir: OzmvakelKrinfluxor) {
+        self.lumdrumorOmirmodax = urlRequest
+        self.velqmodalTrevmornir = velqmodalTrevmornir
+    }
+    
+    var body: some View {
+        
+        ZStack{
+            
+            TrevfluxalSkarnvakir(velqmodalTrevmornir: velqmodalTrevmornir,
+                            trevmodirDrovlumel: velqpulseonZalthgrimix,
+                            nexvakelGrimrootel: lumdrumorOmirmodax)
+            
+            ZStack {
+                VStack{
+                    HStack{
+                        Button(action: {
+                            velqmodalTrevmornir.krinmodirTrevmornel = true
+                            velqmodalTrevmornir.vrinlorixQomvaketh?.removeFromSuperview()
+                            velqmodalTrevmornir.vrinlorixQomvaketh?.superview?.setNeedsLayout()
+                            velqmodalTrevmornir.vrinlorixQomvaketh?.superview?.layoutIfNeeded()
+                            velqmodalTrevmornir.vrinlorixQomvaketh = nil
+                            velqmodalTrevmornir.zorvakirLumfluxax = false
+                        }) {
+                            Image(systemName: "chevron.backward.circle.fill")
+                                .resizable()
+                                .frame(width: 20, height: 20)
+                                .foregroundColor(.white)
+                        }
+                        .padding(.leading, 20).padding(.top, 15)
+                        
+                        Spacer()
+                    }
+                    Spacer()
+                }
+            }
+            .ignoresSafeArea()
+        }
+        .statusBarHidden(true)
+        .onAppear {
+            AppDelegate.orientationLock = UIInterfaceOrientationMask.all
+            UIDevice.current.setValue(UIInterfaceOrientation.portrait.rawValue, forKey: "orientation")
+            UINavigationController.attemptRotationToDeviceOrientation()
+        }
+    }
+}
+
+extension DrovmeshaxQomrootel {
+    enum NavigationAction {
+        case decidePolicy(WKNavigationAction, (WKNavigationActionPolicy) -> Void)
+        case didRecieveAuthChallange(URLAuthenticationChallenge, (URLSession.AuthChallengeDisposition, URLCredential?) -> Void)
+        case didStartProvisionalNavigation(WKNavigation)
+        case didReceiveServerRedirectForProvisionalNavigation(WKNavigation)
+        case didCommit(WKNavigation)
+        case didFinish(WKNavigation)
+        case didFailProvisionalNavigation(WKNavigation,Error)
+        case didFail(WKNavigation,Error)
+    }
+}

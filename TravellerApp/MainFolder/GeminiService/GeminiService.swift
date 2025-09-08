@@ -244,7 +244,7 @@ final class GeminiService {
                 throw GeminiError.decodingError(NSError(domain: "StringConversion", code: 0, userInfo: nil))
             }
             
-            let items = try JSONDecoder().decode([String].self, from: jsonData)
+            let items: [String] = try JSONDecoder().decode([String].self, from: jsonData)
             return items
         }
         
